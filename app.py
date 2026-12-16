@@ -132,7 +132,7 @@ with st.sidebar:
     st.divider()
 
     st.subheader("대화 설정")
-    st.write(f"**모델:** `{MODEL}`")
+    
     st.write(f"**메시지 수:** {len(st.session_state.messages)}")
 
     if st.button("🗑️ 대화 초기화", use_container_width=True):
